@@ -26,8 +26,8 @@ export const timeline: TimelineItem[] = [
     title: { pt: "Future Makers, iniciação científica", en: "Future Makers, undergraduate research" },
     place: "FIAP",
     detail: {
-      pt: "Aprovado pela banca em agosto, apresentado no Talent Summit em setembro e levado ao FIAP Next em novembro.",
-      en: "Approved by the review board in August, presented at Talent Summit in September and taken to FIAP Next in November.",
+      pt: "Aprovado pela banca em agosto, apresentado no Talent Summit em setembro e levado ao FIAP Next em outubro.",
+      en: "Approved by the review board in August, presented at Talent Summit in September and taken to FIAP Next in October.",
     },
   },
   {
