@@ -71,7 +71,6 @@ export const elements: Element[] = [
   { symbol: "Gq", name: "Groq", family: "ai" },
   { symbol: "Br", name: "Amazon Bedrock", family: "ai" },
   { symbol: "Oa", name: "OAuth 2.0", family: "ai" },
-  { symbol: "N8", name: { pt: "n8n (estudando)", en: "n8n (learning)" }, family: "ai" },
 
   { symbol: "La", name: "AWS Lambda", family: "cloud" },
   { symbol: "Sf", name: "Step Functions", family: "cloud" },
