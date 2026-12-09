@@ -47,8 +47,8 @@ export const ui = {
       },
     ] satisfies Localized[],
     continuous: {
-      pt: "Aprendizado contínuo: bootcamps na DIO (TOTVS, Santander, Nexa e Nublify), NLW 22 da Rocketseat e um bootcamp de n8n em andamento.",
-      en: "Continuous learning: DIO bootcamps (TOTVS, Santander, Nexa and Nublify), Rocketseat's NLW 22 and an n8n bootcamp in progress.",
+      pt: "Aprendizado contínuo: bootcamps na DIO (TOTVS, Santander, Nexa e Nublify), NLW 22 da Rocketseat e a Formação Lógica de Programação da DIO, em andamento.",
+      en: "Continuous learning: DIO bootcamps (TOTVS, Santander, Nexa and Nublify), Rocketseat's NLW 22 and DIO's Programming Logic track, in progress.",
     },
   },
   principles: {
